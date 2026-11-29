@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.6-structural-macro-fib",
-    "updated": "2026-11-28T11:45:09+01:00",
+    "updated": "2026-11-29T11:50:02+01:00",
     "note": "Automatisches Marktupdate: 34/34 Symbole aktualisiert. Kurse, RSI14, 50/200DMA, Macro-Weekly-Fib-Level, technischer Status und dynamische Entry/Momentum-Scores sind aktuell. Fundamentale These, qualitative Flags und Buy-Zonen stammen aus dem Research-Stand 2026-10-16T16:15:00+02:00.",
     "researchUpdated": "2026-10-16T16:15:00+02:00",
     "refreshMode": "nightly-market",
@@ -22063,7 +22063,7 @@
     {
       "ticker": "ASML",
       "type": "AI Lithography / Quality",
-      "snapshot": "28 Nov 2026",
+      "snapshot": "29 Nov 2026",
       "status": "DEEP SCAN NOW",
       "reason": "Auto-Check: ~$1325.8, RSI14 38.4, Trend neutral. Research: Semiconductor sell-off is creating better entries; compare valuation and support versus AMAT/NVDA/AVGO.",
       "researchReason": "Semiconductor sell-off is creating better entries; compare valuation and support versus AMAT/NVDA/AVGO.",
@@ -23026,7 +23026,7 @@
     {
       "ticker": "PANW",
       "type": "Cybersecurity / Quality",
-      "snapshot": "28 Nov 2026",
+      "snapshot": "29 Nov 2026",
       "status": "SCAN NEXT",
       "reason": "Auto-Check: ~$366.8, RSI14 56.0, Trend bullish. Research: Structural security growth can diversify away from semiconductor/AI-capex concentration.",
       "researchReason": "Structural security growth can diversify away from semiconductor/AI-capex concentration.",
@@ -23513,7 +23513,7 @@
     {
       "ticker": "MU",
       "type": "AI Memory / Cyclical",
-      "snapshot": "28 Nov 2026",
+      "snapshot": "29 Nov 2026",
       "status": "WAIT FOR BASE",
       "reason": "Auto-Check: ~$647.0, RSI14 40.3, Trend neutral. Research: Memory/AI complex is under pressure; only interesting after technical stabilization and revised entry valuation.",
       "researchReason": "Memory/AI complex is under pressure; only interesting after technical stabilization and revised entry valuation.",
