@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.6-structural-macro-fib",
-    "updated": "2026-12-06T11:43:10+01:00",
+    "updated": "2026-12-07T12:55:42+01:00",
     "note": "Automatisches Marktupdate: 34/34 Symbole aktualisiert. Kurse, RSI14, 50/200DMA, Macro-Weekly-Fib-Level, technischer Status und dynamische Entry/Momentum-Scores sind aktuell. Fundamentale These, qualitative Flags und Buy-Zonen stammen aus dem Research-Stand 2026-10-16T16:15:00+02:00.",
     "researchUpdated": "2026-10-16T16:15:00+02:00",
     "refreshMode": "nightly-market",
@@ -622,6 +622,13 @@
             "h": 353.56,
             "l": 319.13,
             "c": 351.41
+          },
+          {
+            "d": "30.11.2026",
+            "o": 352.65,
+            "h": 370.8318,
+            "l": 347.1,
+            "c": 362.16
           }
         ]
       }
@@ -1148,6 +1155,13 @@
             "h": 26.19,
             "l": 24.29,
             "c": 26.08
+          },
+          {
+            "d": "30.11.2026",
+            "o": 26.0,
+            "h": 26.0,
+            "l": 24.41,
+            "c": 24.45
           }
         ]
       }
@@ -2143,6 +2157,13 @@
             "h": 352.91,
             "l": 289.47,
             "c": 322.04
+          },
+          {
+            "d": "30.11.2026",
+            "o": 327.82,
+            "h": 350.12,
+            "l": 318.34,
+            "c": 321.6
           }
         ]
       }
@@ -2375,6 +2396,13 @@
             "h": 83.53,
             "l": 79.11,
             "c": 82.45
+          },
+          {
+            "d": "30.11.2026",
+            "o": 82.03,
+            "h": 82.5,
+            "l": 76.4,
+            "c": 81.5
           }
         ]
       }
@@ -2391,7 +2419,7 @@
       "l3": "$30–32",
       "flag": "DEEP VALUE / GLP-1 TURNAROUND · L1 ACTIVE · COMPETITION RISK",
       "technicalTrend": "neutral",
-      "expectedUpside": 8.1,
+      "expectedUpside": 8.6,
       "breakdown": {
         "quality": 91,
         "valuation": 94,
@@ -2873,6 +2901,13 @@
             "h": 41.29,
             "l": 38.47,
             "c": 41.07
+          },
+          {
+            "d": "30.11.2026",
+            "o": 40.81,
+            "h": 42.17,
+            "l": 40.47,
+            "c": 41.23
           }
         ]
       }
@@ -4757,6 +4792,13 @@
             "h": 324.46,
             "l": 278.0,
             "c": 312.34
+          },
+          {
+            "d": "30.11.2026",
+            "o": 323.03,
+            "h": 346.06,
+            "l": 312.8,
+            "c": 317.18
           }
         ]
       }
@@ -4773,7 +4815,7 @@
       "l3": "$180–190",
       "flag": "AI SELL-OFF · L1 ACTIVE · WAIT FOR STABILIZATION, DON'T CATCH FALLING KNIFE",
       "technicalTrend": "bearish",
-      "expectedUpside": 72.3,
+      "expectedUpside": 71.6,
       "breakdown": {
         "quality": 97,
         "valuation": 76,
@@ -6641,6 +6683,13 @@
             "h": 171.5,
             "l": 141.17,
             "c": 150.49
+          },
+          {
+            "d": "30.11.2026",
+            "o": 147.32,
+            "h": 159.98,
+            "l": 136.51,
+            "c": 138.81
           }
         ]
       }
@@ -8525,6 +8574,13 @@
             "h": 67.76,
             "l": 63.43,
             "c": 66.63
+          },
+          {
+            "d": "30.11.2026",
+            "o": 66.49,
+            "h": 67.09,
+            "l": 63.73,
+            "c": 64.56
           }
         ]
       }
@@ -10094,6 +10150,13 @@
             "h": 276.93,
             "l": 267.99,
             "c": 272.12
+          },
+          {
+            "d": "30.11.2026",
+            "o": 272.0,
+            "h": 275.92,
+            "l": 265.48,
+            "c": 273.82
           }
         ]
       }
@@ -10823,6 +10886,13 @@
             "h": 257.5,
             "l": 230.53,
             "c": 238.1
+          },
+          {
+            "d": "30.11.2026",
+            "o": 240.6,
+            "h": 269.375,
+            "l": 236.61,
+            "c": 248.05
           }
         ]
       }
@@ -11951,6 +12021,13 @@
             "h": 262.98,
             "l": 233.01,
             "c": 251.88
+          },
+          {
+            "d": "30.11.2026",
+            "o": 248.12,
+            "h": 254.71,
+            "l": 234.58,
+            "c": 241.85
           }
         ]
       }
@@ -12680,6 +12757,13 @@
             "h": 37.43,
             "l": 33.04,
             "c": 37.32
+          },
+          {
+            "d": "30.11.2026",
+            "o": 36.95,
+            "h": 37.0,
+            "l": 34.59,
+            "c": 34.74
           }
         ]
       }
@@ -12696,7 +12780,7 @@
       "l3": "$178–188",
       "flag": "POST-EARNINGS REPRICING · +4.6% DAY · WAIT FOR RETEST",
       "technicalTrend": "bullish",
-      "expectedUpside": -5.5,
+      "expectedUpside": -5.0,
       "breakdown": {
         "quality": 93,
         "valuation": 78,
@@ -14501,6 +14585,13 @@
             "h": 245.13,
             "l": 220.09,
             "c": 241.84
+          },
+          {
+            "d": "30.11.2026",
+            "o": 237.51,
+            "h": 265.05,
+            "l": 226.02,
+            "c": 256.63
           }
         ]
       }
@@ -15286,6 +15377,13 @@
             "h": 285.14,
             "l": 262.73,
             "c": 274.96
+          },
+          {
+            "d": "30.11.2026",
+            "o": 278.46,
+            "h": 301.68,
+            "l": 278.3,
+            "c": 285.39
           }
         ]
       }
@@ -16288,6 +16386,13 @@
             "h": 509.15,
             "l": 477.39,
             "c": 492.85
+          },
+          {
+            "d": "30.11.2026",
+            "o": 494.0,
+            "h": 495.9,
+            "l": 446.13,
+            "c": 450.0
           }
         ]
       }
@@ -16304,7 +16409,7 @@
       "l3": "$195–210",
       "flag": "WELLS FARGO UNDERWEIGHT · PT $225 · GROWTH/LEADERSHIP RISK",
       "technicalTrend": "bearish",
-      "expectedUpside": 21.1,
+      "expectedUpside": 20.7,
       "breakdown": {
         "quality": 86,
         "valuation": 84,
@@ -16583,6 +16688,13 @@
             "h": 237.0,
             "l": 218.0,
             "c": 234.79
+          },
+          {
+            "d": "30.11.2026",
+            "o": 232.33,
+            "h": 232.8,
+            "l": 213.38,
+            "c": 218.6
           }
         ]
       }
@@ -17004,6 +17116,13 @@
             "h": 59.46,
             "l": 53.68,
             "c": 59.14
+          },
+          {
+            "d": "30.11.2026",
+            "o": 58.66,
+            "h": 60.645,
+            "l": 56.98,
+            "c": 57.51
           }
         ]
       }
@@ -17020,7 +17139,7 @@
       "l3": "$112–118",
       "flag": "+6% BOUNCE · CONSENSUS TARGET ~CURRENT PRICE · EARNINGS 28 OCT",
       "technicalTrend": "neutral",
-      "expectedUpside": 81.6,
+      "expectedUpside": 80.7,
       "breakdown": {
         "quality": 92,
         "valuation": 58,
@@ -18888,6 +19007,13 @@
             "h": 94.57,
             "l": 86.85,
             "c": 92.8
+          },
+          {
+            "d": "30.11.2026",
+            "o": 92.05,
+            "h": 92.3,
+            "l": 83.95,
+            "c": 84.46
           }
         ]
       }
@@ -18910,7 +19036,7 @@
       "trend": "Neutral; RSI14 55.2, Kurs vs. 50/200DMA wird automatisch aktualisiert.",
       "marketTrend": "Versorger und erneuerbare Infrastruktur profitieren von Strombedarf, bleiben aber zinssensitiv.",
       "technicalTrend": "neutral",
-      "expectedUpside": 23.5,
+      "expectedUpside": 24.1,
       "breakdown": {
         "quality": 83,
         "valuation": 92,
@@ -20571,6 +20697,13 @@
             "h": 30.7,
             "l": 28.07,
             "c": 30.69
+          },
+          {
+            "d": "30.11.2026",
+            "o": 30.81,
+            "h": 33.65,
+            "l": 30.52,
+            "c": 32.74
           }
         ]
       }
@@ -21353,6 +21486,13 @@
             "h": 60.68,
             "l": 57.81,
             "c": 60.51
+          },
+          {
+            "d": "30.11.2026",
+            "o": 60.21,
+            "h": 60.52,
+            "l": 58.67,
+            "c": 60.25
           }
         ]
       }
@@ -22179,6 +22319,13 @@
             "h": 222.78,
             "l": 211.69,
             "c": 219.36
+          },
+          {
+            "d": "30.11.2026",
+            "o": 220.0,
+            "h": 220.61,
+            "l": 212.32,
+            "c": 217.58
           }
         ]
       }
@@ -22188,7 +22335,7 @@
     {
       "ticker": "ASML",
       "type": "AI Lithography / Quality",
-      "snapshot": "06 Dec 2026",
+      "snapshot": "07 Dec 2026",
       "status": "DEEP SCAN NOW",
       "reason": "Auto-Check: ~$1323.3, RSI14 40.8, Trend bearish. Research: Semiconductor sell-off is creating better entries; compare valuation and support versus AMAT/NVDA/AVGO.",
       "researchReason": "Semiconductor sell-off is creating better entries; compare valuation and support versus AMAT/NVDA/AVGO.",
@@ -23151,6 +23298,13 @@
             "h": 1414.72,
             "l": 1235.1,
             "c": 1325.8199
+          },
+          {
+            "d": "30.11.2026",
+            "o": 1332.79,
+            "h": 1379.17,
+            "l": 1289.0,
+            "c": 1323.35
           }
         ]
       }
@@ -23158,37 +23312,37 @@
     {
       "ticker": "PANW",
       "type": "Cybersecurity / Quality",
-      "snapshot": "06 Dec 2026",
+      "snapshot": "07 Dec 2026",
       "status": "SCAN NEXT",
       "reason": "Auto-Check: ~$466.6, RSI14 74.6, Trend bullish. Research: Structural security growth can diversify away from semiconductor/AI-capex concentration.",
       "researchReason": "Structural security growth can diversify away from semiconductor/AI-capex concentration.",
       "weeklyFib": {
         "anchorLow": 139.57,
         "anchorLowDate": "23.02.2026",
-        "anchorHigh": 432.33,
-        "anchorHighDate": "05.10.2026",
+        "anchorHigh": 474.29,
+        "anchorHighDate": "30.11.2026",
         "priorCycleHigh": 223.61,
         "priorCycleHighDate": "27.10.2025",
         "resetDrawdownPct": 60.2,
-        "macroGainPct": 209.8,
+        "macroGainPct": 239.8,
         "anchorConfidence": "HIGH",
         "levels": {
-          "0.236": 363.2386,
-          "0.382": 320.4957,
-          "0.5": 285.95,
-          "0.618": 251.4043,
-          "0.786": 202.2206,
-          "0.882": 174.1157,
-          "0.941": 156.8428
+          "0.236": 395.2961,
+          "0.382": 346.427,
+          "0.5": 306.93,
+          "0.618": 267.433,
+          "0.786": 211.2001,
+          "0.882": 179.067,
+          "0.941": 159.3185
         },
-        "coveragePct": 45.15,
-        "maxLeverageTheoretical": 2.21,
+        "coveragePct": 48.09,
+        "maxLeverageTheoretical": 2.08,
         "maxLeverageBuffered": 1.5,
-        "safetyBufferPct": 11.29,
+        "safetyBufferPct": 12.02,
         "status": "WAIT 0.5",
         "nextRatio": "0.5",
-        "nextPrice": 285.95,
-        "distanceToNextPct": 38.72,
+        "nextPrice": 306.93,
+        "distanceToNextPct": 34.22,
         "method": "structural-macro-reset-weekly",
         "chart": [
           {
@@ -23645,6 +23799,13 @@
             "h": 367.26,
             "l": 337.23,
             "c": 366.76
+          },
+          {
+            "d": "30.11.2026",
+            "o": 379.01,
+            "h": 474.29,
+            "l": 378.01,
+            "c": 466.61
           }
         ]
       }
@@ -23652,7 +23813,7 @@
     {
       "ticker": "MU",
       "type": "AI Memory / Cyclical",
-      "snapshot": "06 Dec 2026",
+      "snapshot": "07 Dec 2026",
       "status": "WAIT FOR BASE",
       "reason": "Auto-Check: ~$727.1, RSI14 47.9, Trend neutral. Research: Memory/AI complex is under pressure; only interesting after technical stabilization and revised entry valuation.",
       "researchReason": "Memory/AI complex is under pressure; only interesting after technical stabilization and revised entry valuation.",
@@ -24636,6 +24797,13 @@
             "h": 720.69,
             "l": 548.13,
             "c": 646.95
+          },
+          {
+            "d": "30.11.2026",
+            "o": 674.75,
+            "h": 774.8,
+            "l": 669.84,
+            "c": 727.08
           }
         ]
       }
