@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.6-structural-macro-fib",
-    "updated": "2026-12-12T18:11:13+01:00",
+    "updated": "2026-12-13T17:27:58+01:00",
     "note": "Automatisches Marktupdate: 34/34 Symbole aktualisiert. Kurse, RSI14, 50/200DMA, Macro-Weekly-Fib-Level, technischer Status und dynamische Entry/Momentum-Scores sind aktuell. Fundamentale These, qualitative Flags und Buy-Zonen stammen aus dem Research-Stand 2026-10-16T16:15:00+02:00.",
     "researchUpdated": "2026-10-16T16:15:00+02:00",
     "refreshMode": "nightly-market",
@@ -2419,7 +2419,7 @@
       "l3": "$30–32",
       "flag": "DEEP VALUE / GLP-1 TURNAROUND · L1 ACTIVE · COMPETITION RISK",
       "technicalTrend": "neutral",
-      "expectedUpside": 10.1,
+      "expectedUpside": 10.2,
       "breakdown": {
         "quality": 91,
         "valuation": 94,
@@ -6692,7 +6692,7 @@
       "l3": "$57–60",
       "flag": "L1 ACTIVE · OCTOBER BASE IMPROVING · KEEP REVERSAL DISCIPLINE",
       "technicalTrend": "bearish",
-      "expectedUpside": 60.1,
+      "expectedUpside": 59.3,
       "breakdown": {
         "quality": 86,
         "valuation": 84,
@@ -22313,7 +22313,7 @@
     {
       "ticker": "ASML",
       "type": "AI Lithography / Quality",
-      "snapshot": "12 Dec 2026",
+      "snapshot": "13 Dec 2026",
       "status": "DEEP SCAN NOW",
       "reason": "Auto-Check: ~$1313.1, RSI14 42.9, Trend bearish. Research: Semiconductor sell-off is creating better entries; compare valuation and support versus AMAT/NVDA/AVGO.",
       "researchReason": "Semiconductor sell-off is creating better entries; compare valuation and support versus AMAT/NVDA/AVGO.",
@@ -23290,7 +23290,7 @@
     {
       "ticker": "PANW",
       "type": "Cybersecurity / Quality",
-      "snapshot": "12 Dec 2026",
+      "snapshot": "13 Dec 2026",
       "status": "SCAN NEXT",
       "reason": "Auto-Check: ~$439.8, RSI14 61.8, Trend bullish. Research: Structural security growth can diversify away from semiconductor/AI-capex concentration.",
       "researchReason": "Structural security growth can diversify away from semiconductor/AI-capex concentration.",
@@ -23791,7 +23791,7 @@
     {
       "ticker": "MU",
       "type": "AI Memory / Cyclical",
-      "snapshot": "12 Dec 2026",
+      "snapshot": "13 Dec 2026",
       "status": "WAIT FOR BASE",
       "reason": "Auto-Check: ~$756.8, RSI14 51.6, Trend neutral. Research: Memory/AI complex is under pressure; only interesting after technical stabilization and revised entry valuation.",
       "researchReason": "Memory/AI complex is under pressure; only interesting after technical stabilization and revised entry valuation.",
