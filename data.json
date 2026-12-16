@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.6-structural-macro-fib",
-    "updated": "2026-12-15T22:58:58+01:00",
+    "updated": "2026-12-16T14:39:54+01:00",
     "note": "Automatisches Marktupdate: 34/34 Symbole aktualisiert. Kurse, RSI14, 50/200DMA, Macro-Weekly-Fib-Level, technischer Status und dynamische Entry/Momentum-Scores sind aktuell. Fundamentale These, qualitative Flags und Buy-Zonen stammen aus dem Research-Stand 2026-10-16T16:15:00+02:00.",
     "researchUpdated": "2026-10-16T16:15:00+02:00",
     "refreshMode": "nightly-market",
@@ -652,7 +652,7 @@
       "l3": "$18–19",
       "flag": "DEEP VALUE · ~6% YIELD · ANALYST TARGET ~+32% · L1 ACTIVE",
       "technicalTrend": "neutral",
-      "expectedUpside": 11.4,
+      "expectedUpside": 13.0,
       "breakdown": {
         "quality": 84,
         "valuation": 98,
@@ -2447,7 +2447,7 @@
       "l3": "$30–32",
       "flag": "DEEP VALUE / GLP-1 TURNAROUND · L1 ACTIVE · COMPETITION RISK",
       "technicalTrend": "neutral",
-      "expectedUpside": 12.1,
+      "expectedUpside": 11.8,
       "breakdown": {
         "quality": 91,
         "valuation": 94,
@@ -10958,7 +10958,7 @@
       "l3": "$195–205",
       "flag": "+6% BOUNCE · WAIT FOR RETEST OF NEW SUPPORT",
       "technicalTrend": "neutral",
-      "expectedUpside": 42.2,
+      "expectedUpside": 41.5,
       "breakdown": {
         "quality": 88,
         "valuation": 79,
@@ -12843,7 +12843,7 @@
       "l3": "$178–188",
       "flag": "POST-EARNINGS REPRICING · +4.6% DAY · WAIT FOR RETEST",
       "technicalTrend": "neutral",
-      "expectedUpside": 8.2,
+      "expectedUpside": 8.5,
       "breakdown": {
         "quality": 93,
         "valuation": 78,
@@ -15477,7 +15477,7 @@
       "l3": "$455–470",
       "flag": "CORE QUALITY · STRONG BUY · EARNINGS 28 OCT · PRICE NEAR HIGH RANGE",
       "technicalTrend": "neutral",
-      "expectedUpside": 50.7,
+      "expectedUpside": 50.3,
       "breakdown": {
         "quality": 98,
         "valuation": 65,
@@ -16493,7 +16493,7 @@
       "l3": "$195–210",
       "flag": "WELLS FARGO UNDERWEIGHT · PT $225 · GROWTH/LEADERSHIP RISK",
       "technicalTrend": "bearish",
-      "expectedUpside": 16.3,
+      "expectedUpside": 17.1,
       "breakdown": {
         "quality": 86,
         "valuation": 84,
@@ -17237,7 +17237,7 @@
       "l3": "$112–118",
       "flag": "+6% BOUNCE · CONSENSUS TARGET ~CURRENT PRICE · EARNINGS 28 OCT",
       "technicalTrend": "bearish",
-      "expectedUpside": 94.5,
+      "expectedUpside": 93.8,
       "breakdown": {
         "quality": 92,
         "valuation": 58,
@@ -19134,7 +19134,7 @@
       "trend": "Bearish; RSI14 48.5, Kurs vs. 50/200DMA wird automatisch aktualisiert.",
       "marketTrend": "Versorger und erneuerbare Infrastruktur profitieren von Strombedarf, bleiben aber zinssensitiv.",
       "technicalTrend": "bearish",
-      "expectedUpside": 29.1,
+      "expectedUpside": 28.4,
       "breakdown": {
         "quality": 83,
         "valuation": 92,
@@ -22472,7 +22472,7 @@
     {
       "ticker": "ASML",
       "type": "AI Lithography / Quality",
-      "snapshot": "15 Dec 2026",
+      "snapshot": "16 Dec 2026",
       "status": "DEEP SCAN NOW",
       "reason": "Auto-Check: ~$1272.0, RSI14 39.7, Trend bearish. Research: Semiconductor sell-off is creating better entries; compare valuation and support versus AMAT/NVDA/AVGO.",
       "researchReason": "Semiconductor sell-off is creating better entries; compare valuation and support versus AMAT/NVDA/AVGO.",
@@ -23456,7 +23456,7 @@
     {
       "ticker": "PANW",
       "type": "Cybersecurity / Quality",
-      "snapshot": "15 Dec 2026",
+      "snapshot": "16 Dec 2026",
       "status": "SCAN NEXT",
       "reason": "Auto-Check: ~$439.6, RSI14 60.7, Trend bullish. Research: Structural security growth can diversify away from semiconductor/AI-capex concentration.",
       "researchReason": "Structural security growth can diversify away from semiconductor/AI-capex concentration.",
@@ -23964,7 +23964,7 @@
     {
       "ticker": "MU",
       "type": "AI Memory / Cyclical",
-      "snapshot": "15 Dec 2026",
+      "snapshot": "16 Dec 2026",
       "status": "WAIT FOR BASE",
       "reason": "Auto-Check: ~$743.3, RSI14 50.4, Trend neutral. Research: Memory/AI complex is under pressure; only interesting after technical stabilization and revised entry valuation.",
       "researchReason": "Memory/AI complex is under pressure; only interesting after technical stabilization and revised entry valuation.",
