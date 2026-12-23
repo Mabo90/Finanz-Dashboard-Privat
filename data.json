@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.6-structural-macro-fib",
-    "updated": "2026-12-22T10:23:13+01:00",
+    "updated": "2026-12-23T09:59:10+01:00",
     "note": "Automatisches Marktupdate: 34/34 Symbole aktualisiert. Kurse, RSI14, 50/200DMA, Macro-Weekly-Fib-Level, technischer Status und dynamische Entry/Momentum-Scores sind aktuell. Fundamentale These, qualitative Flags und Buy-Zonen stammen aus dem Research-Stand 2026-10-16T16:15:00+02:00.",
     "researchUpdated": "2026-10-16T16:15:00+02:00",
     "refreshMode": "nightly-market",
@@ -2475,7 +2475,7 @@
       "l3": "$30–32",
       "flag": "DEEP VALUE / GLP-1 TURNAROUND · L1 ACTIVE · COMPETITION RISK",
       "technicalTrend": "bearish",
-      "expectedUpside": 17.9,
+      "expectedUpside": 17.6,
       "breakdown": {
         "quality": 91,
         "valuation": 94,
@@ -3045,9 +3045,9 @@
         "chart": [
           {
             "d": "20.12.2021",
-            "o": 64.81,
+            "o": 64.332,
             "h": 67.073,
-            "l": 63.33,
+            "l": 63.926,
             "c": 66.48
           },
           {
@@ -4936,9 +4936,9 @@
         "chart": [
           {
             "d": "20.12.2021",
-            "o": 28.374,
+            "o": 28.891,
             "h": 30.059,
-            "l": 27.401,
+            "l": 28.449,
             "c": 29.64
           },
           {
@@ -6776,7 +6776,7 @@
       "l3": "$57–60",
       "flag": "L1 ACTIVE · OCTOBER BASE IMPROVING · KEEP REVERSAL DISCIPLINE",
       "technicalTrend": "bearish",
-      "expectedUpside": 57.1,
+      "expectedUpside": 56.7,
       "breakdown": {
         "quality": 86,
         "valuation": 84,
@@ -6827,9 +6827,9 @@
         "chart": [
           {
             "d": "20.12.2021",
-            "o": 39.82,
+            "o": 41.95,
             "h": 44.35,
-            "l": 39.82,
+            "l": 41.45,
             "c": 43.91
           },
           {
@@ -11023,10 +11023,10 @@
         "sma50": 244.8242,
         "sma200": 233.8019,
         "rsi14": 33.73,
-        "high52": 303.79,
+        "high52": 303.1,
         "low52": 185.5
       },
-      "autoNote": "Auto: RSI14 33.7 · 50DMA $244.8 · 200DMA $233.8 · 52W High $303.8",
+      "autoNote": "Auto: RSI14 33.7 · 50DMA $244.8 · 200DMA $233.8 · 52W High $303.1",
       "weeklyFib": {
         "anchorLow": 195.32,
         "anchorLowDate": "27.05.2024",
@@ -12156,7 +12156,7 @@
       "l3": "$28–30",
       "flag": "+5% DAY · L1 ACTIVE · TURNAROUND STILL NEEDS FOLLOW-THROUGH",
       "technicalTrend": "bearish",
-      "expectedUpside": 9.5,
+      "expectedUpside": 9.3,
       "breakdown": {
         "quality": 85,
         "valuation": 81,
@@ -16628,9 +16628,9 @@
         "chart": [
           {
             "d": "20.12.2021",
-            "o": 550.91,
+            "o": 560.3,
             "h": 572.57,
-            "l": 538.05,
+            "l": 552.24,
             "c": 569.62
           },
           {
@@ -18961,9 +18961,9 @@
         "chart": [
           {
             "d": "20.12.2021",
-            "o": 122.5,
+            "o": 126.292,
             "h": 130.338,
-            "l": 121.0,
+            "l": 125.12,
             "c": 129.714
           },
           {
@@ -24172,7 +24172,7 @@
     {
       "ticker": "ASML",
       "type": "AI Lithography / Quality",
-      "snapshot": "22 Dec 2026",
+      "snapshot": "23 Dec 2026",
       "status": "DEEP SCAN NOW",
       "reason": "Auto-Check: ~$1408.6, RSI14 53.1, Trend bearish. Research: Semiconductor sell-off is creating better entries; compare valuation and support versus AMAT/NVDA/AVGO.",
       "researchReason": "Semiconductor sell-off is creating better entries; compare valuation and support versus AMAT/NVDA/AVGO.",
@@ -25163,7 +25163,7 @@
     {
       "ticker": "PANW",
       "type": "Cybersecurity / Quality",
-      "snapshot": "22 Dec 2026",
+      "snapshot": "23 Dec 2026",
       "status": "SCAN NEXT",
       "reason": "Auto-Check: ~$493.3, RSI14 70.9, Trend bullish. Research: Structural security growth can diversify away from semiconductor/AI-capex concentration.",
       "researchReason": "Structural security growth can diversify away from semiconductor/AI-capex concentration.",
@@ -25678,7 +25678,7 @@
     {
       "ticker": "MU",
       "type": "AI Memory / Cyclical",
-      "snapshot": "22 Dec 2026",
+      "snapshot": "23 Dec 2026",
       "status": "WAIT FOR BASE",
       "reason": "Auto-Check: ~$800.0, RSI14 54.1, Trend neutral. Research: Memory/AI complex is under pressure; only interesting after technical stabilization and revised entry valuation.",
       "researchReason": "Memory/AI complex is under pressure; only interesting after technical stabilization and revised entry valuation.",
