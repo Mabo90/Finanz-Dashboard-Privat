@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.6-structural-macro-fib",
-    "updated": "2027-01-01T11:02:55+01:00",
+    "updated": "2027-01-02T10:28:58+01:00",
     "note": "Automatisches Marktupdate: 32/34 Symbole aktualisiert. Kurse, RSI14, 50/200DMA, Macro-Weekly-Fib-Level, technischer Status und dynamische Entry/Momentum-Scores sind aktuell. Fundamentale These, qualitative Flags und Buy-Zonen stammen aus dem Research-Stand 2026-10-16T16:15:00+02:00.",
     "researchUpdated": "2026-10-16T16:15:00+02:00",
     "refreshMode": "nightly-market",
@@ -24385,7 +24385,7 @@
     {
       "ticker": "ASML",
       "type": "AI Lithography / Quality",
-      "snapshot": "01 Jan 2027",
+      "snapshot": "02 Jan 2027",
       "status": "DEEP SCAN NOW",
       "reason": "Auto-Check: ~$1354.3, RSI14 47.9, Trend bearish. Research: Semiconductor sell-off is creating better entries; compare valuation and support versus AMAT/NVDA/AVGO.",
       "researchReason": "Semiconductor sell-off is creating better entries; compare valuation and support versus AMAT/NVDA/AVGO.",
@@ -25390,7 +25390,7 @@
     {
       "ticker": "PANW",
       "type": "Cybersecurity / Quality",
-      "snapshot": "01 Jan 2027",
+      "snapshot": "02 Jan 2027",
       "status": "SCAN NEXT",
       "reason": "Auto-Check: ~$514.2, RSI14 71.5, Trend bullish. Research: Structural security growth can diversify away from semiconductor/AI-capex concentration.",
       "researchReason": "Structural security growth can diversify away from semiconductor/AI-capex concentration.",
